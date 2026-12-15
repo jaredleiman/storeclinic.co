@@ -351,6 +351,58 @@
     </li>
   </ul>
 
+  <h2>Now check it the way an AI shopping agent reads it</h2>
+  <p>AI shopping agents are starting to visit stores on behalf of buyers, and they read pages as text, not as pictures. In November 2026 we ran the same kind of reading across 1,073 stores and published it as the <a href="research-agent-readiness-study.html">agent-readiness study</a>. These 5 checks come from that study, ordered by how many stores failed them. The base is different from the 7 checks above (1,073 stores, not 1,008), so the two counts are not mixed.</p>
+
+  <ul class="check-list">
+    <li class="check-item">
+      <input type="checkbox" aria-label="Agent check 1 passed: an agent can find my returns page">
+      <div>
+        <h3>1. No returns page an agent can find</h3>
+        <p class="check-stat">411 of 1,073 stores (38.3%) had no findable returns page.</p>
+        <p><strong>Check it:</strong> agents check return terms before recommending a store. If your returns page is only reachable through a checkout flow or an image link, an agent reads your store as having no returns.</p>
+        <p><strong>Typical fix:</strong> Minutes: publish the page, link it in the footer, and state the policy in structured data with the free <a href="agent-readiness-schema-pack.html">schema pack</a></p>
+      </div>
+    </li>
+    <li class="check-item">
+      <input type="checkbox" aria-label="Agent check 2 passed: my main product page does not read as sold out">
+      <div>
+        <h3>2. Main product page reads as sold out</h3>
+        <p class="check-stat">341 of 1,073 stores (31.8%) had a main product page that read as sold out or unavailable.</p>
+        <p><strong>Check it:</strong> read your main product page as plain text. If it says sold out or unavailable anywhere prominent while the product can still be bought, an agent will not dig past the label.</p>
+        <p><strong>Typical fix:</strong> Fix the inventory or variant display so the page states what is actually in stock</p>
+      </div>
+    </li>
+    <li class="check-item">
+      <input type="checkbox" aria-label="Agent check 3 passed: my add-to-cart control is readable in the page content">
+      <div>
+        <h3>3. No add-to-cart control an agent can read</h3>
+        <p class="check-stat">328 of 1,073 stores (30.6%) had no add-to-cart control readable in the page content.</p>
+        <p><strong>Check it:</strong> if your buy button exists only as a script or an image, it does not exist for a text-reading agent.</p>
+        <p><strong>Typical fix:</strong> Put a visible add-to-cart control in the page&rsquo;s ordinary content</p>
+      </div>
+    </li>
+    <li class="check-item">
+      <input type="checkbox" aria-label="Agent check 4 passed: my prices are readable as page text">
+      <div>
+        <h3>4. Price not readable as page text</h3>
+        <p class="check-stat">322 of 1,073 stores (30.0%) did not show a price an agent could read as page text.</p>
+        <p><strong>Check it:</strong> a price an agent cannot read is a product it cannot quote, compare, or recommend. If your price only appears inside an image or after a script runs, leave the box unticked.</p>
+        <p><strong>Typical fix:</strong> Show the price as ordinary page text on the product page</p>
+      </div>
+    </li>
+    <li class="check-item">
+      <input type="checkbox" aria-label="Agent check 5 passed: an agent can find a buyable product from my homepage">
+      <div>
+        <h3>5. No buyable product findable from the public pages</h3>
+        <p class="check-stat">316 of 1,073 stores (29.5%) had no buyable product an agent could find from the public pages.</p>
+        <p><strong>Check it:</strong> starting from your homepage and following only your own visible links, can a reader reach a product with a price? An agent that cannot find a product never reaches the question of buying it.</p>
+        <p><strong>Typical fix:</strong> Link a shop or collection page from the homepage, listing products with prices as text</p>
+      </div>
+    </li>
+  </ul>
+  <p>Across all 5 checks, only 201 of 1,073 stores (18.7%) passed every one. The free <a href="agent-readiness-schema-pack.html">schema pack</a> covers the structured-data half of these fixes.</p>
+
   <div class="note-box">
     <p><strong>Who this is not for:</strong> Not for Etsy, eBay, Amazon, or other marketplace listings — this checklist is for standalone stores on Shopify, WooCommerce, Squarespace, Wix, or BigCommerce.</p>
   </div>
