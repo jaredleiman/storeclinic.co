@@ -22,10 +22,26 @@ StoreClinic read 1,008 live online stores the way a first-time buyer reads them:
 
 Full study, methodology, and copy-paste citations: https://storeclinic.co/research-1008-store-study.html
 
+## Agent-Readiness Check (1,073 stores, Nov 2026 crawl)
+
+StoreClinic read 1,073 online stores as page text, the way an AI shopping agent reads them, and counted what an agent could not find or read. Static check of public pages only; no live agent sessions, no accounts, no purchases attempted. Headline findings:
+
+- 872 of 1,073 stores (81.3%) had at least one agent-readability gap.
+- 411 of 1,073 stores (38.3%) had no findable returns page.
+- 341 of 1,073 stores (31.8%) had a main product page that read as sold out or unavailable.
+- 328 of 1,073 stores (30.6%) had no add-to-cart control readable in the page content.
+- 322 of 1,073 stores (30.0%) did not show a price readable as page text.
+- 316 of 1,073 stores (29.5%) had no buyable product findable from the public pages.
+- 258 of 1,073 stores (24.0%) had no findable shipping page.
+- Only 201 of 1,073 stores (18.7%) passed every static check.
+
+Full study, methodology, and copy-paste citations: https://storeclinic.co/research-agent-readiness-study.html
+
 ## Links
 
 - Home: https://storeclinic.co/
 - The 1,008-store study: https://storeclinic.co/research-1008-store-study.html
+- The agent-readiness study: https://storeclinic.co/research-agent-readiness-study.html
 - Blog: https://storeclinic.co/blog.html
 - Free mini-teardown: https://storeclinic.co/free-mini-teardown.html
 - Sample report (a fictional store, labeled as such): https://storeclinic.co/sample-report.html
