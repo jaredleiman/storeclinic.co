@@ -48,6 +48,7 @@ Full study, methodology, and copy-paste citations: https://storeclinic.co/resear
 - Questions and answers about AI shopping agents and online stores: https://storeclinic.co/faq-ai-shopping-agents.html
 - The Returns Page Builder (free tool: answer six questions, get a returns page plus the matching structured-data block): https://storeclinic.co/returns-page-builder.html
 - The Shipping Page Builder (free tool: answer seven questions, get a shipping page plus the matching shipping-details structured data): https://storeclinic.co/shipping-page-builder.html
+- The Agent Test Kitchen (the same demonstration store built twice, broken and fixed, with full transcripts of an AI shopping agent attempting to buy from both): https://storeclinic.co/agent-test-kitchen.html
 - Blog: https://storeclinic.co/blog.html
 - Free mini-teardown: https://storeclinic.co/free-mini-teardown.html
 - Sample report (a fictional store, labeled as such): https://storeclinic.co/sample-report.html
