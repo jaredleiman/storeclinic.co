@@ -46,6 +46,7 @@ Full study, methodology, and copy-paste citations: https://storeclinic.co/resear
 - The agent-readiness self-check (free five-question scored quiz): https://storeclinic.co/agent-readiness-self-check.html
 - The Agent-Ready Store mark (standard, qualification, and the directory of verified stores): https://storeclinic.co/agent-ready.html and https://storeclinic.co/agent-ready-stores.html
 - Questions and answers about AI shopping agents and online stores: https://storeclinic.co/faq-ai-shopping-agents.html
+- The Returns Page Builder (free tool: answer six questions, get a returns page plus the matching structured-data block): https://storeclinic.co/returns-page-builder.html
 - Blog: https://storeclinic.co/blog.html
 - Free mini-teardown: https://storeclinic.co/free-mini-teardown.html
 - Sample report (a fictional store, labeled as such): https://storeclinic.co/sample-report.html
