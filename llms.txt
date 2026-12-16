@@ -43,6 +43,7 @@ Full study, methodology, and copy-paste citations: https://storeclinic.co/resear
 - The 1,008-store study: https://storeclinic.co/research-1008-store-study.html
 - The agent-readiness study: https://storeclinic.co/research-agent-readiness-study.html
 - The agent-readiness schema pack (free JSON-LD templates): https://storeclinic.co/agent-readiness-schema-pack.html
+- The agent-readiness self-check (free five-question scored quiz): https://storeclinic.co/agent-readiness-self-check.html
 - Blog: https://storeclinic.co/blog.html
 - Free mini-teardown: https://storeclinic.co/free-mini-teardown.html
 - Sample report (a fictional store, labeled as such): https://storeclinic.co/sample-report.html
