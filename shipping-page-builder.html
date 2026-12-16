@@ -4,6 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Answer seven questions and get a shipping page for your store in plain text, plus the matching shipping-details structured data. Free, runs in your browser, nothing stored.">
+<link rel="canonical" href="https://storeclinic.co/shipping-page-builder.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="StoreClinic">
+<meta property="og:title" content="Shipping Page Builder | StoreClinic">
+<meta property="og:description" content="Answer seven questions and get a shipping page for your store in plain text, plus the matching shipping-details structured data. Free, runs in your browser, nothing stored.">
+<meta property="og:url" content="https://storeclinic.co/shipping-page-builder.html">
+<meta property="og:image" content="https://storeclinic.co/og-card.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Shipping Page Builder | StoreClinic">
+<meta name="twitter:description" content="Answer seven questions and get a shipping page for your store in plain text, plus the matching shipping-details structured data. Free, runs in your browser, nothing stored.">
+<meta name="twitter:image" content="https://storeclinic.co/og-card.svg">
 <title>Shipping Page Builder | StoreClinic</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -264,6 +275,72 @@
 
   .fld input[type="text"], .fld input[type="number"]{padding:7px 10px;border:1px solid var(--border, #E5E0D5);border-radius:8px;font:inherit;margin-left:6px;}
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "Shipping Page Builder",
+ "url": "https://storeclinic.co/shipping-page-builder.html",
+ "applicationCategory": "BusinessApplication",
+ "operatingSystem": "Any",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ },
+ "provider": {
+  "@id": "https://storeclinic.co/#organization"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What should a shipping page include?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "What shipping costs, how long handling takes, how long delivery takes, where you ship, which carriers you use, and whether tracking is included. The builder asks for each one and writes the page from your answers."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Why does a shipping page matter for AI shopping agents?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Agents quote delivery cost and timing when they recommend a product. In StoreClinic's check of 1,073 stores, 258 (24.0%) had no findable shipping page."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "My rates are calculated at checkout. What should the page say?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Say exactly that, and give handling and delivery times anyway. The builder leaves the rate out of the structured data rather than inventing one; a made-up rate in schema is worse than none."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is the structured-data block for?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It states the same terms in OfferShippingDetails markup, so machines read the same shipping terms your customers read. It must match your actual practice."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does the builder store my answers?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. The builder runs entirely in your browser; nothing you type is sent or saved."
+   }
+  }
+ ]
+}
+</script>
 </head>
 <body>
 
@@ -351,6 +428,18 @@
   <p>Shipping is one of the pages agents and buyers both look for. Its usual partner is the returns page: the free <a href="returns-page-builder.html">Returns Page Builder</a> writes that one, and the <a href="agent-readiness-self-check.html">self-check</a> runs all five agent checks in two minutes.</p>
   <div class="cta-row"><a class="btn-primary" href="free-mini-teardown.html">Request the free mini-teardown</a> <a class="btn-secondary" href="returns-page-builder.html">Build the returns page</a></div>
 </div>
+
+  <h2>Questions</h2>
+  <h3>What should a shipping page include?</h3>
+  <p>What shipping costs, how long handling takes, how long delivery takes, where you ship, which carriers you use, and whether tracking is included. The builder asks for each one and writes the page from your answers.</p>
+  <h3>Why does a shipping page matter for AI shopping agents?</h3>
+  <p>Agents quote delivery cost and timing when they recommend a product. In StoreClinic's check of 1,073 stores, 258 (24.0%) had no findable shipping page.</p>
+  <h3>My rates are calculated at checkout. What should the page say?</h3>
+  <p>Say exactly that, and give handling and delivery times anyway. The builder leaves the rate out of the structured data rather than inventing one; a made-up rate in schema is worse than none.</p>
+  <h3>What is the structured-data block for?</h3>
+  <p>It states the same terms in OfferShippingDetails markup, so machines read the same shipping terms your customers read. It must match your actual practice.</p>
+  <h3>Does the builder store my answers?</h3>
+  <p>No. The builder runs entirely in your browser; nothing you type is sent or saved.</p>
 </main>
 <script>
 function val(name) { var el = document.querySelector('input[name="' + name + '"]:checked'); return el ? el.value : ''; }

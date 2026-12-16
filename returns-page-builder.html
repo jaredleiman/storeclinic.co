@@ -4,6 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Answer six questions and get a returns page for your store, written in plain text, plus the matching structured-data block. Free, runs in your browser, nothing stored.">
+<link rel="canonical" href="https://storeclinic.co/returns-page-builder.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="StoreClinic">
+<meta property="og:title" content="Returns Page Builder | StoreClinic">
+<meta property="og:description" content="Answer six questions and get a returns page for your store, written in plain text, plus the matching structured-data block. Free, runs in your browser, nothing stored.">
+<meta property="og:url" content="https://storeclinic.co/returns-page-builder.html">
+<meta property="og:image" content="https://storeclinic.co/og-card.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Returns Page Builder | StoreClinic">
+<meta name="twitter:description" content="Answer six questions and get a returns page for your store, written in plain text, plus the matching structured-data block. Free, runs in your browser, nothing stored.">
+<meta name="twitter:image" content="https://storeclinic.co/og-card.svg">
 <title>Returns Page Builder | StoreClinic</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -264,6 +275,72 @@
 
   .fld input[type="text"], .fld input[type="number"]{padding:7px 10px;border:1px solid var(--border, #E5E0D5);border-radius:8px;font:inherit;margin-left:6px;}
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "Returns Page Builder",
+ "url": "https://storeclinic.co/returns-page-builder.html",
+ "applicationCategory": "BusinessApplication",
+ "operatingSystem": "Any",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ },
+ "provider": {
+  "@id": "https://storeclinic.co/#organization"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What should a returns page include?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Your return window, the condition items must be in, who pays for return shipping, how a return starts, and when the refund lands. The builder asks for each one and writes the page from your answers."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Why does a returns page matter for AI shopping agents?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Agents check return terms before recommending a store. In StoreClinic's check of 1,073 stores, 411 (38.3%) had no findable returns page, which makes a store harder for an agent to recommend."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is the structured-data block for?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It states the same policy in MerchantReturnPolicy markup, the format Google documents for return policies, so machines read the same terms your customers read. It must match your actual practice."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does the builder store my answers?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. The builder runs entirely in your browser; nothing you type is sent or saved."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is the generated page legal advice?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. It is a plain-language draft of your own policy. Check it against your actual practice and your obligations before publishing."
+   }
+  }
+ ]
+}
+</script>
 </head>
 <body>
 
@@ -348,6 +425,18 @@
   <p>Returns are one of five agent checks. The other four are free on the <a href="agent-readiness-self-check.html">self-check page</a>, and stores that pass all five can earn the <a href="agent-ready.html">Agent-Ready Store mark</a>. The returns page's usual partner is the shipping page: the free <a href="shipping-page-builder.html">Shipping Page Builder</a> writes that one the same way.</p>
   <div class="cta-row"><a class="btn-primary" href="free-mini-teardown.html">Request the free mini-teardown</a> <a class="btn-secondary" href="agent-readiness-self-check.html">Run the self-check</a></div>
 </div>
+
+  <h2>Questions</h2>
+  <h3>What should a returns page include?</h3>
+  <p>Your return window, the condition items must be in, who pays for return shipping, how a return starts, and when the refund lands. The builder asks for each one and writes the page from your answers.</p>
+  <h3>Why does a returns page matter for AI shopping agents?</h3>
+  <p>Agents check return terms before recommending a store. In StoreClinic's check of 1,073 stores, 411 (38.3%) had no findable returns page, which makes a store harder for an agent to recommend.</p>
+  <h3>What is the structured-data block for?</h3>
+  <p>It states the same policy in MerchantReturnPolicy markup, the format Google documents for return policies, so machines read the same terms your customers read. It must match your actual practice.</p>
+  <h3>Does the builder store my answers?</h3>
+  <p>No. The builder runs entirely in your browser; nothing you type is sent or saved.</p>
+  <h3>Is the generated page legal advice?</h3>
+  <p>No. It is a plain-language draft of your own policy. Check it against your actual practice and your obligations before publishing.</p>
 </main>
 <script>
 function val(name) { var el = document.querySelector('input[name="' + name + '"]:checked'); return el ? el.value : ''; }
