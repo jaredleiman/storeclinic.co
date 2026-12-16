@@ -1,0 +1,16 @@
+check,stores,percent,base
+Stores assessed (had a product page),1073,100.0,1073
+No returns page findable,411,38.3,1073
+Main product reads sold out or unavailable,341,31.8,1073
+No readable add-to-cart control,328,30.6,1073
+Price not readable as text,322,30.0,1073
+No buyable product findable,316,29.5,1073
+No shipping page findable,258,24.0,1073
+Product page fully readable,363,33.8,1073
+Discovery: product found,643,59.9,1073
+Discovery: partially found,114,10.6,1073
+Discovery: not found,316,29.5,1073
+Hard blocks encountered,343,32.0,1073
+Bot defenses actively challenging,3,0.3,1073
+Stores with no static gaps,201,18.7,1073
+Stores with at least one static gap,872,81.3,1073
