@@ -1,0 +1,101 @@
+# StoreClinic
+
+> StoreClinic sells written conversion audits for independent online stores on Shopify, WooCommerce, Squarespace, Wix, and BigCommerce. Every audit reads the store's own public pages, cites the evidence behind each finding, and is reviewed by a person before it is delivered. Reports are never auto-sent. StoreClinic is run by Brahka Labs. The named person behind StoreClinic is Jared Leiman. Contact: hello@storeclinic.co
+
+This is the full-text companion to https://storeclinic.co/llms.txt . It expands both studies with their full findings tables, methodology, and limits, plus the offers and key links. The two studies use different bases (1,008 stores and 1,073 stores); their numbers should not be mixed.
+
+## Offers
+
+- Conversion Teardown ($349, once): a written audit report (PDF, 8 to 12 pages) covering an executive summary and revenue impact analysis, the offer and pricing structure scored from 1 to 10, product page copy diagnosis with fixes, a trust and credibility gap analysis, an agent-readability check (can AI shopping agents find and read the store), "The One Thing" highest-impact move, and a 7-item prioritized action plan labeled by effort. Delivered in 48 to 72 hours, all platforms. Full refund if the report holds fewer than 3 specific, actionable fixes. The full $349 is credited toward a Growth Audit within 14 days, so the upgrade difference is $450.
+- Growth Audit ($799, once): everything in the Conversion Teardown, in a written audit report (PDF, 10 to 14 pages), plus a 15 to 20 minute Loom video walkthrough of the store, priority queue delivery within 48 hours, and a live agent checkout test in which an AI shopping agent walks the store to the payment step and every wall it hits is documented. The live session runs only on a store whose owner ordered it, one store at a time, and never completes a purchase.
+- Free mini-teardown: 3 specific findings from a store's public pages, sent by email, free, with no call and no obligation. Request it at https://storeclinic.co/free-mini-teardown.html
+- Pricing answers page: https://storeclinic.co/pricing.html
+- About and methodology: https://storeclinic.co/about.html
+
+## How the 1 to 10 offer score works
+
+Every Conversion Teardown and Growth Audit scores the offer and pricing structure from 1 to 10. The public sample report (a fictional store, labeled as such) shows the format: one overall offer score, then element scores with the reason for each. The elements shown in the sample are offer clarity, price anchoring, ladder logic, risk reversal, entry offer, and urgency / reason to buy now. Sample: https://storeclinic.co/sample-report.html
+
+## Independent Store Conversion Study (1,008 stores, Oct-Nov 2026)
+
+StoreClinic read 1,008 live online stores the way a first-time buyer reads them: the homepage, the featured product, the policy pages, the signup forms. Public pages only, with no accounts and no back-end access.
+
+### Findings (base: 1,008 stores)
+
+| What was checked | Stores | Why it costs sales | Typical fix |
+| --- | --- | --- | --- |
+| No findable shipping page | 593 of 1,008 (58.8%) | A shopper who cannot find shipping cost and timing before checkout has to guess, and guessing is where carts get left behind. | Minutes: publish the page and link it in the footer |
+| No product reviews on product pages | 521 of 1,008 (51.7%) | A first-time visitor gets no proof that anyone else bought the product and liked it. | Short setup: a reviews app and a request to past buyers |
+| No email capture | 479 of 1,008 (47.5%) | Everyone who leaves without buying is unreachable afterwards. | Minutes-scale setup: a signup form or popup |
+| No findable returns page | 475 of 1,008 (47.1%) | Buying feels riskier when the way back is hidden. | Minutes: publish the page and link it in the footer |
+| Sale price equal to the regular price | 270 of 1,008 (26.8%) | The discount is not real, and a shopper who notices it stops trusting the rest of the page. | Minutes: correct the compare-at prices |
+| Featured homepage product sold out | 104 of 1,008 (10.3%) | The front window of the store points at something that cannot be bought. | Minutes: swap the featured product |
+| Product descriptions of only a few lines | 93 of 1,008 (9.2%) | The shopper gets dimensions and materials, not a reason to buy. | Page rewrite |
+| Copy written like a warehouse label | Not counted (qualitative) | Product pages list specifications the way a stockroom would, instead of making the argument for the product. It was not scored, so it carries no number. | Page rewrite |
+
+### How we counted (1,008-store study)
+
+- The crawl ran in October and November 2026 and covers 1,008 stores where every check on the study page could be completed. Stores where a check could not be completed are not in the count.
+- Each store was read from its public pages only, following the path a first-time buyer follows: the homepage, the featured product, the footer policy links, and any signup form. No customer accounts, no logins, and no back-end access.
+- A page counts as missing when a buyer following the store's own visible links could not find it. A sale counts as fake when the sale price shown was identical to the regular price shown next to it. The review count is about what a visitor can see on the product page, not about what a store may collect somewhere else.
+- Outside context cited on the study page: Littledata puts the average Shopify store conversion rate at 1.4%, with the top 10% of Shopify stores at 4.7% (Littledata, via Blend Commerce, updated November 2026). Those two numbers are Littledata's; every other number in the study is from StoreClinic's own crawl.
+
+Full study, methodology, and copy-paste citations: https://storeclinic.co/research-1008-store-study.html
+
+## Agent-Readiness Check (1,073 stores, Nov 2026 crawl)
+
+StoreClinic read 1,073 online stores as page text, the way an AI shopping agent reads them, and counted what an agent could not find or read. Static check of public pages only; no live agent sessions, no accounts, no purchases attempted.
+
+### Findings (base: 1,073 stores)
+
+| What was checked | Stores | Why it costs sales | Typical fix |
+| --- | --- | --- | --- |
+| At least one agent-readability gap | 872 of 1,073 (81.3%) | At least one gap an AI shopping agent cannot read past. | See the rows below |
+| No findable returns page | 411 of 1,073 (38.3%) | Agents check return terms before recommending a store. A returns page an agent cannot find reads as a store with no returns. | Minutes: publish the page and link it in the footer |
+| Main product page reads as sold out or unavailable | 341 of 1,073 (31.8%) | An agent will not dig past a sold-out label. If the product can be bought, the page has to say so where an agent reads it. | Fix the inventory or variant display so the page states what is actually in stock |
+| No add-to-cart control readable in the page content | 328 of 1,073 (30.6%) | A buy button that only exists as a script or an image is a button an agent cannot use. | Put a visible add-to-cart control in the page's ordinary content |
+| Price not readable as page text | 322 of 1,073 (30.0%) | A price an agent cannot read is a product it cannot quote, compare, or recommend. | Show the price as ordinary page text on the product page |
+| No buyable product findable from the public pages | 316 of 1,073 (29.5%) | An agent that cannot find a product with a price never reaches the question of whether to buy it. | Link a shop or collection page from the homepage, listing products with prices as text |
+| No findable shipping page | 258 of 1,073 (24.0%) | Without shipping costs and timeframes, an agent cannot quote a total or promise a delivery date, so it recommends a store that can. | Minutes: publish the page with costs and timeframes, linked in the footer |
+| Product page fully readable (price, variants, stock status) | 363 of 1,073 (33.8%) | Two out of three stores gave an agent only part of the product facts, or none of them. | State price, variant options, and stock status as page text on every product page |
+| Bot walls actively challenging agents | 3 of 1,073 (0.3%) | Stores are rarely blocking agents. The failures above are reading failures, and reading failures are fixable with page changes, not new platforms. | No action needed at most stores |
+| Passed every static check | 201 of 1,073 (18.7%) | Only 201 stores passed every static check. | - |
+
+### How we counted (1,073-store check)
+
+- The check ran in December 2026 on store pages crawled in November 2026. It covers 1,073 stores where a product page could be read. Stores without a readable product page are not in the count. This base is different from the 1,008-store conversion study, and the two studies' numbers should not be mixed.
+- Each store was assessed from its public pages only, read as page text: the homepage, a product page, and the policy pages linked from the site. No customer accounts, no logins, and no back-end access.
+- This was a static check. It judges what an agent can find and read: whether a buyable product is discoverable, whether the product page states its price, variants, and stock status as readable content, and whether the store challenges automated readers. It does not judge whether an agent can complete a purchase. That question needs a live session, which StoreClinic runs only on a store whose owner has ordered a Growth Audit, one store at a time, stopping at the payment step.
+- A page counts as missing when an agent following the store's own visible links could not find it. A product counts as unreadable when its price or stock status does not appear as page text an agent can read.
+
+### What this check does not prove (limits, from the study page)
+
+- Readability is the front door, not the whole visit: a store can pass every check and still lose an agent at a discount popup or a forced account wall on the way to checkout.
+- The crawl is from November 2026; stores change, and a store counted here may have fixed its pages since.
+- Agents differ. The check assessed what any text-reading agent faces on these pages, not one named product's behavior on one day.
+- Structured data and llms.txt make facts easier to read; neither guarantees any specific agent will read them, rank a store, or buy.
+
+Full study, methodology, and copy-paste citations: https://storeclinic.co/research-agent-readiness-study.html
+
+## Links
+
+- Home: https://storeclinic.co/
+- About StoreClinic and how we count: https://storeclinic.co/about.html
+- Pricing answers: https://storeclinic.co/pricing.html
+- The 1,008-store study: https://storeclinic.co/research-1008-store-study.html
+- The agent-readiness study: https://storeclinic.co/research-agent-readiness-study.html
+- The agent-readiness schema pack (free JSON-LD templates): https://storeclinic.co/agent-readiness-schema-pack.html
+- The agent-readiness self-check (free five-question scored quiz): https://storeclinic.co/agent-readiness-self-check.html
+- The Agent-Ready Store mark (standard, qualification, and the directory of verified stores): https://storeclinic.co/agent-ready.html and https://storeclinic.co/agent-ready-stores.html
+- Questions and answers about AI shopping agents and online stores: https://storeclinic.co/faq-ai-shopping-agents.html
+- The Returns Page Builder (free tool: answer six questions, get a returns page plus the matching structured-data block): https://storeclinic.co/returns-page-builder.html
+- The Shipping Page Builder (free tool: answer seven questions, get a shipping page plus the matching shipping-details structured data): https://storeclinic.co/shipping-page-builder.html
+- The Agent Test Kitchen (the same demonstration store built twice, broken and fixed, with full transcripts of an AI shopping agent attempting to buy from both): https://storeclinic.co/agent-test-kitchen.html
+- Agent View (free bookmarklet: one click shows any store page as a text-reading AI agent receives it, scored against five checks): https://storeclinic.co/agent-view.html
+- The Agent Check API (free developer endpoint running the same page-level checks, JSON out): https://storeclinic.co/agent-check-api.html
+- The StoreClinic datasets (both 2026 studies as downloadable CSV and JSON, aggregate counts only, free to cite with a link): https://storeclinic.co/research-datasets.html
+- Blog: https://storeclinic.co/blog.html
+- Free mini-teardown: https://storeclinic.co/free-mini-teardown.html
+- Sample report (a fictional store, labeled as such): https://storeclinic.co/sample-report.html
+- Revenue-gap calculator: https://storeclinic.co/revenue-gap-calculator.html
+- Short version for AI readers: https://storeclinic.co/llms.txt
