@@ -59,3 +59,7 @@ Full study, methodology, and copy-paste citations: https://storeclinic.co/resear
 - Free mini-teardown: https://storeclinic.co/free-mini-teardown.html
 - Sample report (a fictional store, labeled as such): https://storeclinic.co/sample-report.html
 - Revenue-gap calculator: https://storeclinic.co/revenue-gap-calculator.html
+- Media kit (citable charts, boilerplate, press contact): https://storeclinic.co/media-kit.html
+- The 7 conversion leaks hub (one page per leak, with the check and the fix): https://storeclinic.co/conversion-leaks.html
+- Glossary of conversion and AI shopping terms: https://storeclinic.co/glossary.html
+- Embeddable revenue gap calculator (free, one snippet): https://storeclinic.co/calculator-embed.html

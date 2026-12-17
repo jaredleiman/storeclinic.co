@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="368" viewBox="0 0 720 368" role="img" aria-label="The most common conversion leaks (1,008 stores)">
+<rect width="720" height="368" fill="#FAF8F3"/>
+<text x="24" y="36" font-family="Georgia, serif" font-size="22" fill="#1A1A18">The most common conversion leaks (1,008 stores)</text>
+<text x="24" y="84" font-family="Arial, sans-serif" font-size="15" fill="#1A1A18">No shipping page</text>
+<rect x="24" y="90" width="282" height="10" fill="#0F6E56"/>
+<text x="316" y="100" font-family="Arial, sans-serif" font-size="14" fill="#085041">58.8%</text>
+<text x="24" y="128" font-family="Arial, sans-serif" font-size="15" fill="#1A1A18">No product reviews</text>
+<rect x="24" y="134" width="248" height="10" fill="#0F6E56"/>
+<text x="282" y="144" font-family="Arial, sans-serif" font-size="14" fill="#085041">51.7%</text>
+<text x="24" y="172" font-family="Arial, sans-serif" font-size="15" fill="#1A1A18">No email capture</text>
+<rect x="24" y="178" width="228" height="10" fill="#0F6E56"/>
+<text x="262" y="188" font-family="Arial, sans-serif" font-size="14" fill="#085041">47.5%</text>
+<text x="24" y="216" font-family="Arial, sans-serif" font-size="15" fill="#1A1A18">No returns page</text>
+<rect x="24" y="222" width="226" height="10" fill="#0F6E56"/>
+<text x="260" y="232" font-family="Arial, sans-serif" font-size="14" fill="#085041">47.1%</text>
+<text x="24" y="260" font-family="Arial, sans-serif" font-size="15" fill="#1A1A18">Sale price = regular price</text>
+<rect x="24" y="266" width="128" height="10" fill="#0F6E56"/>
+<text x="162" y="276" font-family="Arial, sans-serif" font-size="14" fill="#085041">26.8%</text>
+<text x="24" y="304" font-family="Arial, sans-serif" font-size="15" fill="#1A1A18">Featured product sold out</text>
+<rect x="24" y="310" width="49" height="10" fill="#0F6E56"/>
+<text x="83" y="320" font-family="Arial, sans-serif" font-size="14" fill="#085041">10.3%</text>
+<text x="24" y="354" font-family="Arial, sans-serif" font-size="12" fill="#888780">Source: StoreClinic Independent Store Conversion Study, 1,008 stores, Oct-Nov 2026. storeclinic.co</text>
+</svg>
