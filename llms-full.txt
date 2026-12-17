@@ -99,3 +99,26 @@ Full study, methodology, and copy-paste citations: https://storeclinic.co/resear
 - Sample report (a fictional store, labeled as such): https://storeclinic.co/sample-report.html
 - Revenue-gap calculator: https://storeclinic.co/revenue-gap-calculator.html
 - Short version for AI readers: https://storeclinic.co/llms.txt
+
+## The seven conversion leaks (1,008-store study, per-leak pages)
+
+Each leak below also has its own page on storeclinic.co under /conversion-leaks.html and the leak-*.html pages.
+
+- No shipping page (58.8%, 593 of 1,008): buyers cannot learn the cost or the arrival date before checkout. Fix: publish a shipping page stating cost or how it is calculated, handling time, transit time, where you ship, and the carrier. StoreClinic's free Shipping Page Builder writes the page and the matching structured data.
+- No product reviews (51.7%, 521 of 1,008): the product page shows no buyer-written proof. Fix: enable reviews on the product page and ask past buyers; only real reviews count.
+- No email capture (47.5%, 479 of 1,008): no findable way to leave an email address. Fix: restock alerts on product pages first, then a footer signup.
+- No returns page (47.1%, 475 of 1,008): buyers cannot learn the terms before buying. Fix: publish a returns page stating the window, condition, who pays return shipping, and refund timing. StoreClinic's free Returns Page Builder writes the page and the matching MerchantReturnPolicy structured data.
+- Fake sale pricing (26.8%, 270 of 1,008): the same price shown as both the regular and the sale price. Fix: show one honest price, or a real comparison price that was actually charged.
+- Featured product sold out (10.3%, 104 of 1,008): the homepage's hero product cannot be bought. Fix: feature what is in stock and add a restock signup to sold-out products.
+- Product description under 50 characters (9.2%, 93 of 1,008): too short to answer what the product is, who it is for, materials, size, and what makes it different. Fix: write the facts as text on the product page.
+
+## Definitions (from storeclinic.co/glossary.html)
+
+- Conversion teardown: a written audit of one online store that reads its public pages the way a first-time buyer does and reports the specific places the store loses sales, with the fixes ranked. StoreClinic's costs $349.
+- Agent readiness: how completely an AI shopping agent can find a store's products and read their price, stock status, shipping terms, and returns terms from the store's public pages.
+- Fake sale: showing the same price as both the regular price and the sale price, so the discount a buyer is shown does not exist.
+- Offer score: StoreClinic's 1 to 10 score of how strongly a store's product offer (product, price, and proof, as the pages present them) gives a first-time visitor a reason to buy.
+
+## Press and data
+
+StoreClinic's media kit is at https://storeclinic.co/media-kit.html. Both datasets are free to use with a link, at https://storeclinic.co/research-datasets.html. Contact: hello@storeclinic.co.
