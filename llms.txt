@@ -54,6 +54,8 @@ Full study, methodology, and copy-paste citations: https://storeclinic.co/resear
 - The Agent Test Kitchen (the same demonstration store built twice, broken and fixed, with full transcripts of an AI shopping agent attempting to buy from both): https://storeclinic.co/agent-test-kitchen.html
 - Agent View (free bookmarklet: one click shows any store page as a text-reading AI agent receives it, scored against five checks): https://storeclinic.co/agent-view.html
 - The Agent Check API (free developer endpoint running the same page-level checks, JSON out): https://storeclinic.co/agent-check-api.html
+- Leak Watch (a free monthly re-check of a store's public pages against the seven leaks, with an email report of what changed): https://storeclinic.co/leak-watch.html
+- The instant agent check (one public page read the way an AI shopping agent reads it, five checks, free): https://storeclinic.co/agent-check.html
 - The StoreClinic datasets (both 2026 studies as downloadable CSV and JSON, aggregate counts only, free to cite with a link): https://storeclinic.co/research-datasets.html
 - Blog: https://storeclinic.co/blog.html
 - Free mini-teardown: https://storeclinic.co/free-mini-teardown.html
