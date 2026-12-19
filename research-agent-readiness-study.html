@@ -266,54 +266,119 @@
 
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://storeclinic.co/#organization",
+   "name": "StoreClinic",
+   "url": "https://storeclinic.co/",
+   "email": "hello@storeclinic.co",
+   "logo": "https://storeclinic.co/og-card.png",
+   "sameAs": [
+    "https://www.facebook.com/profile.php?id=61597256828114",
+    "https://www.instagram.com/storeclinic.co/",
+    "https://www.threads.com/@storeclinic.co",
+    "https://x.com/storeclinicco",
+    "https://www.youtube.com/@StoreClinic"
+   ],
+   "parentOrganization": {
+    "@type": "Organization",
+    "name": "Brahka Labs"
+   }
+  },
+  {
+   "@type": "Service",
+   "name": "StoreClinic Conversion Audits",
+   "serviceType": "Conversion rate optimization audit",
+   "url": "https://storeclinic.co/#pricing",
+   "provider": {
+    "@id": "https://storeclinic.co/#organization"
+   },
+   "areaServed": "Worldwide",
+   "offers": [
     {
-      "@type": "Organization",
-      "@id": "https://storeclinic.co/#organization",
-      "name": "StoreClinic",
-      "url": "https://storeclinic.co/",
-      "email": "hello@storeclinic.co",
-      "logo": "https://storeclinic.co/og-card.png",
-      "sameAs": ["https://www.facebook.com/profile.php?id=61597256828114", "https://www.instagram.com/storeclinic.co/", "https://www.threads.com/@storeclinic.co", "https://x.com/storeclinicco", "https://www.youtube.com/@StoreClinic"],
-      "parentOrganization": {
-        "@type": "Organization",
-        "name": "Brahka Labs"
-      }
+     "@type": "Offer",
+     "name": "Conversion Teardown",
+     "price": "349",
+     "priceCurrency": "USD"
     },
     {
-      "@type": "Service",
-      "name": "StoreClinic Conversion Audits",
-      "serviceType": "Conversion rate optimization audit",
-      "url": "https://storeclinic.co/#pricing",
-      "provider": { "@id": "https://storeclinic.co/#organization" },
-      "areaServed": "Worldwide",
-      "offers": [
-        { "@type": "Offer", "name": "Conversion Teardown", "price": "349", "priceCurrency": "USD" },
-        { "@type": "Offer", "name": "Growth Audit", "price": "799", "priceCurrency": "USD" }
-      ]
-    },
-    {
-      "@type": "Dataset",
-      "@id": "https://storeclinic.co/research-agent-readiness-study.html#dataset",
-      "name": "StoreClinic Agent-Readiness Check (1,073 stores, November 2026 crawl)",
-      "description": "A static check of 1,073 online stores, read from their public pages as text, the way an AI shopping agent reads them. Counts how many stores an agent could not fully read: no findable returns page, a main product page reading as sold out, no readable add-to-cart control, a price not readable as page text, no buyable product findable, and no findable shipping page.",
-      "url": "https://storeclinic.co/research-agent-readiness-study.html",
-      "datePublished": "2026-12-15",
-      "creator": { "@id": "https://storeclinic.co/#organization" },
-      "publisher": { "@id": "https://storeclinic.co/#organization" },
-      "measurementTechnique": "Static inspection of public storefront pages only, read as page text; no live agent sessions, no customer accounts, no logins, no back-end access.",
-      "variableMeasured": [
-        { "@type": "PropertyValue", "name": "Stores with at least one agent-readability gap", "value": 81.3, "unitText": "PERCENT", "description": "872 of 1,073 stores." },
-        { "@type": "PropertyValue", "name": "Stores with no findable returns page", "value": 38.3, "unitText": "PERCENT", "description": "411 of 1,073 stores." },
-        { "@type": "PropertyValue", "name": "Stores whose main product page reads as sold out or unavailable", "value": 31.8, "unitText": "PERCENT", "description": "341 of 1,073 stores." },
-        { "@type": "PropertyValue", "name": "Stores with no readable add-to-cart control", "value": 30.6, "unitText": "PERCENT", "description": "328 of 1,073 stores." },
-        { "@type": "PropertyValue", "name": "Stores whose price is not readable as page text", "value": 30.0, "unitText": "PERCENT", "description": "322 of 1,073 stores." },
-        { "@type": "PropertyValue", "name": "Stores where no buyable product could be found from the public pages", "value": 29.5, "unitText": "PERCENT", "description": "316 of 1,073 stores." },
-        { "@type": "PropertyValue", "name": "Stores with no findable shipping page", "value": 24.0, "unitText": "PERCENT", "description": "258 of 1,073 stores." }
-      ]
+     "@type": "Offer",
+     "name": "Growth Audit",
+     "price": "799",
+     "priceCurrency": "USD"
     }
-  ]
+   ]
+  },
+  {
+   "@type": "Dataset",
+   "@id": "https://storeclinic.co/research-agent-readiness-study.html#dataset",
+   "name": "StoreClinic Agent-Readiness Check (1,073 stores, November 2026 crawl)",
+   "description": "A static check of 1,073 online stores, read from their public pages as text, the way an AI shopping agent reads them. Counts how many stores an agent could not fully read: no findable returns page, a main product page reading as sold out, no readable add-to-cart control, a price not readable as page text, no buyable product findable, and no findable shipping page.",
+   "url": "https://storeclinic.co/research-agent-readiness-study.html",
+   "datePublished": "2026-12-15",
+   "creator": {
+    "@id": "https://storeclinic.co/#organization"
+   },
+   "publisher": {
+    "@id": "https://storeclinic.co/#organization"
+   },
+   "measurementTechnique": "Static inspection of public storefront pages only, read as page text; no live agent sessions, no customer accounts, no logins, no back-end access.",
+   "variableMeasured": [
+    {
+     "@type": "PropertyValue",
+     "name": "Stores with at least one agent-readability gap",
+     "value": 81.3,
+     "unitText": "PERCENT",
+     "description": "872 of 1,073 stores."
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Stores with no findable returns page",
+     "value": 38.3,
+     "unitText": "PERCENT",
+     "description": "411 of 1,073 stores."
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Stores whose main product page reads as sold out or unavailable",
+     "value": 31.8,
+     "unitText": "PERCENT",
+     "description": "341 of 1,073 stores."
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Stores with no readable add-to-cart control",
+     "value": 30.6,
+     "unitText": "PERCENT",
+     "description": "328 of 1,073 stores."
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Stores whose price is not readable as page text",
+     "value": 30.0,
+     "unitText": "PERCENT",
+     "description": "322 of 1,073 stores."
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Stores where no buyable product could be found from the public pages",
+     "value": 29.5,
+     "unitText": "PERCENT",
+     "description": "316 of 1,073 stores."
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Stores with no findable shipping page",
+     "value": 24.0,
+     "unitText": "PERCENT",
+     "description": "258 of 1,073 stores."
+    }
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+ ]
 }
 </script>
 </head>

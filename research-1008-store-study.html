@@ -266,65 +266,128 @@
 
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://storeclinic.co/#organization",
+   "name": "StoreClinic",
+   "url": "https://storeclinic.co/",
+   "email": "hello@storeclinic.co",
+   "logo": "https://storeclinic.co/og-card.png",
+   "sameAs": [
+    "https://www.facebook.com/profile.php?id=61597256828114",
+    "https://www.instagram.com/storeclinic.co/",
+    "https://www.threads.com/@storeclinic.co",
+    "https://x.com/storeclinicco",
+    "https://www.youtube.com/@StoreClinic"
+   ],
+   "parentOrganization": {
+    "@type": "Organization",
+    "name": "Brahka Labs"
+   }
+  },
+  {
+   "@type": "Service",
+   "name": "StoreClinic Conversion Audits",
+   "serviceType": "Conversion rate optimization audit",
+   "url": "https://storeclinic.co/#pricing",
+   "provider": {
+    "@id": "https://storeclinic.co/#organization"
+   },
+   "areaServed": "Worldwide",
+   "offers": [
     {
-      "@type": "Organization",
-      "@id": "https://storeclinic.co/#organization",
-      "name": "StoreClinic",
-      "url": "https://storeclinic.co/",
-      "email": "hello@storeclinic.co",
-      "logo": "https://storeclinic.co/og-card.png",
-      "sameAs": ["https://www.facebook.com/profile.php?id=61597256828114", "https://www.instagram.com/storeclinic.co/", "https://www.threads.com/@storeclinic.co", "https://x.com/storeclinicco", "https://www.youtube.com/@StoreClinic"],
-      "parentOrganization": {
-        "@type": "Organization",
-        "name": "Brahka Labs"
-      }
+     "@type": "Offer",
+     "name": "Conversion Teardown",
+     "price": "349",
+     "priceCurrency": "USD"
     },
     {
-      "@type": "Service",
-      "name": "StoreClinic Conversion Audits",
-      "serviceType": "Conversion rate optimization audit",
-      "url": "https://storeclinic.co/#pricing",
-      "provider": { "@id": "https://storeclinic.co/#organization" },
-      "areaServed": "Worldwide",
-      "offers": [
-        { "@type": "Offer", "name": "Conversion Teardown", "price": "349", "priceCurrency": "USD" },
-        { "@type": "Offer", "name": "Growth Audit", "price": "799", "priceCurrency": "USD" }
-      ]
-    },
-    {
-      "@type": "Dataset",
-      "@id": "https://storeclinic.co/research-1008-store-study.html#dataset",
-      "name": "StoreClinic 1,008-Store Conversion Check (October-November 2026)",
-      "description": "A check of 1,008 live online stores, read from their public pages the way a first-time buyer navigates them: homepage, featured product, footer policy links, and signup forms. Counts how many stores were missing a findable shipping page, visible product reviews, email capture, a findable returns page, honest sale pricing, and an in-stock featured product.",
-      "url": "https://storeclinic.co/research-1008-store-study.html",
-      "datePublished": "2026-11-07",
-      "creator": { "@id": "https://storeclinic.co/#organization" },
-      "publisher": { "@id": "https://storeclinic.co/#organization" },
-      "measurementTechnique": "Inspection of public storefront pages only, following visible navigation; no customer accounts, logins, or back-end access.",
-      "variableMeasured": [
-        { "@type": "PropertyValue", "name": "Stores with no findable shipping page", "value": 58.8, "unitText": "PERCENT", "description": "593 of 1,008 stores." },
-        { "@type": "PropertyValue", "name": "Stores with no product reviews visible on product pages", "value": 51.7, "unitText": "PERCENT", "description": "521 of 1,008 stores." },
-        { "@type": "PropertyValue", "name": "Stores with no email capture", "value": 47.5, "unitText": "PERCENT", "description": "479 of 1,008 stores." },
-        { "@type": "PropertyValue", "name": "Stores with no findable returns page", "value": 47.1, "unitText": "PERCENT", "description": "475 of 1,008 stores." },
-        { "@type": "PropertyValue", "name": "Stores displaying a sale price equal to the regular price", "value": 26.8, "unitText": "PERCENT", "description": "270 of 1,008 stores." },
-        { "@type": "PropertyValue", "name": "Stores whose featured homepage product was sold out", "value": 10.3, "unitText": "PERCENT", "description": "104 of 1,008 stores." }
-      ]
-    },
-    {
-      "@type": "VideoObject",
-      "@id": "https://storeclinic.co/research-1008-store-study.html#video",
-      "name": "We Checked 1,008 Stores: 7 Mistakes That Kill Sales",
-      "description": "The StoreClinic 1,008-store check walked through: the findings that show up most often on real online stores, and what each one costs.",
-      "thumbnailUrl": ["https://i.ytimg.com/vi/btdmTWoRbc0/maxresdefault.jpg"],
-      "uploadDate": "2026-11-06",
-      "duration": "PT5M10S",
-      "contentUrl": "https://www.youtube.com/watch?v=btdmTWoRbc0",
-      "embedUrl": "https://www.youtube.com/embed/btdmTWoRbc0",
-      "publisher": { "@id": "https://storeclinic.co/#organization" }
+     "@type": "Offer",
+     "name": "Growth Audit",
+     "price": "799",
+     "priceCurrency": "USD"
     }
-  ]
+   ]
+  },
+  {
+   "@type": "Dataset",
+   "@id": "https://storeclinic.co/research-1008-store-study.html#dataset",
+   "name": "StoreClinic 1,008-Store Conversion Check (October-November 2026)",
+   "description": "A check of 1,008 live online stores, read from their public pages the way a first-time buyer navigates them: homepage, featured product, footer policy links, and signup forms. Counts how many stores were missing a findable shipping page, visible product reviews, email capture, a findable returns page, honest sale pricing, and an in-stock featured product.",
+   "url": "https://storeclinic.co/research-1008-store-study.html",
+   "datePublished": "2026-11-07",
+   "creator": {
+    "@id": "https://storeclinic.co/#organization"
+   },
+   "publisher": {
+    "@id": "https://storeclinic.co/#organization"
+   },
+   "measurementTechnique": "Inspection of public storefront pages only, following visible navigation; no customer accounts, logins, or back-end access.",
+   "variableMeasured": [
+    {
+     "@type": "PropertyValue",
+     "name": "Stores with no findable shipping page",
+     "value": 58.8,
+     "unitText": "PERCENT",
+     "description": "593 of 1,008 stores."
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Stores with no product reviews visible on product pages",
+     "value": 51.7,
+     "unitText": "PERCENT",
+     "description": "521 of 1,008 stores."
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Stores with no email capture",
+     "value": 47.5,
+     "unitText": "PERCENT",
+     "description": "479 of 1,008 stores."
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Stores with no findable returns page",
+     "value": 47.1,
+     "unitText": "PERCENT",
+     "description": "475 of 1,008 stores."
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Stores displaying a sale price equal to the regular price",
+     "value": 26.8,
+     "unitText": "PERCENT",
+     "description": "270 of 1,008 stores."
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Stores whose featured homepage product was sold out",
+     "value": 10.3,
+     "unitText": "PERCENT",
+     "description": "104 of 1,008 stores."
+    }
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "@type": "VideoObject",
+   "@id": "https://storeclinic.co/research-1008-store-study.html#video",
+   "name": "We Checked 1,008 Stores: 7 Mistakes That Kill Sales",
+   "description": "The StoreClinic 1,008-store check walked through: the findings that show up most often on real online stores, and what each one costs.",
+   "thumbnailUrl": [
+    "https://i.ytimg.com/vi/btdmTWoRbc0/maxresdefault.jpg"
+   ],
+   "uploadDate": "2026-11-06",
+   "duration": "PT5M10S",
+   "contentUrl": "https://www.youtube.com/watch?v=btdmTWoRbc0",
+   "embedUrl": "https://www.youtube.com/embed/btdmTWoRbc0",
+   "publisher": {
+    "@id": "https://storeclinic.co/#organization"
+   }
+  }
+ ]
 }
 </script>
 </head>
