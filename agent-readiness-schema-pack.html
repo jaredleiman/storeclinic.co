@@ -198,7 +198,7 @@
   .footer-logo{font-family:var(--serif);font-size:24px;color:var(--white);text-decoration:none;}
   .footer-logo span{color:var(--teal-light);font-style:italic;}
   footer p{font-size:13.5px;color:rgba(255,255,255,0.55);}
-  .footer-links{margin-left:auto;display:flex;gap:26px;}
+  .footer-links{margin-left:auto;display:flex;gap:26px;flex-wrap:wrap;}
   .footer-links a{font-size:13.5px;color:rgba(255,255,255,0.72);text-decoration:none;}
   .footer-links a:hover{color:var(--teal-light);}
 
@@ -217,8 +217,9 @@
     nav.main-nav a.nav-link{display:none;}
     nav.main-nav{margin-left:auto;}
     .brand img{height:44px;}
-    .brand-name{font-size:25px;}
-    .header-inner{padding:16px 20px;}
+    .brand-name{font-size:21px;}
+    .header-inner{padding:16px 20px;gap:12px;}
+    .nav-cta{padding:10px 14px;font-size:15px;white-space:nowrap;}
     .wrap{padding:0 20px;}
     .section{padding:64px 0;}
     .pain-grid{grid-template-columns:1fr;}
@@ -268,6 +269,7 @@
   .var-table{width:100%;border-collapse:collapse;font-size:15.5px;margin:14px 0 8px;}
   .var-table td{padding:8px 10px;border-bottom:1px solid var(--border);color:var(--ink-mid);vertical-align:top;}
   .var-table td.f{color:var(--ink);font-weight:600;white-space:nowrap;}
+  @media (max-width:720px){ .var-table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;} }
 </style>
 
 <script type="application/ld+json">

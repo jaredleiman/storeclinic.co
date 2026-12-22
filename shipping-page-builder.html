@@ -198,7 +198,7 @@
   .footer-logo{font-family:var(--serif);font-size:24px;color:var(--white);text-decoration:none;}
   .footer-logo span{color:var(--teal-light);font-style:italic;}
   footer p{font-size:13.5px;color:rgba(255,255,255,0.55);}
-  .footer-links{margin-left:auto;display:flex;gap:26px;}
+  .footer-links{margin-left:auto;display:flex;gap:26px;flex-wrap:wrap;}
   .footer-links a{font-size:13.5px;color:rgba(255,255,255,0.72);text-decoration:none;}
   .footer-links a:hover{color:var(--teal-light);}
 
@@ -217,8 +217,9 @@
     nav.main-nav a.nav-link{display:none;}
     nav.main-nav{margin-left:auto;}
     .brand img{height:44px;}
-    .brand-name{font-size:25px;}
-    .header-inner{padding:16px 20px;}
+    .brand-name{font-size:21px;}
+    .header-inner{padding:16px 20px;gap:12px;}
+    .nav-cta{padding:10px 14px;font-size:15px;white-space:nowrap;}
     .wrap{padding:0 20px;}
     .section{padding:64px 0;}
     .pain-grid{grid-template-columns:1fr;}
@@ -274,6 +275,8 @@
   .quiz-q input{margin-right:6px;}
 
   .fld input[type="text"], .fld input[type="number"]{padding:7px 10px;border:1px solid var(--border, #E5E0D5);border-radius:8px;font:inherit;margin-left:6px;}
+  .code-block{background:var(--teal-deep);color:#E8F2ED;border-radius:var(--radius);padding:20px 22px;margin:18px 0 8px;overflow-x:auto;}
+  .code-block pre{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:13.5px;line-height:1.55;white-space:pre;}
 </style>
 <script type="application/ld+json">
 {
