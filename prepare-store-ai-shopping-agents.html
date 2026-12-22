@@ -353,7 +353,8 @@
   <p>AI shopping agents now read stores the way a careful assistant would: they look for a price, a stock status, shipping terms, and a returns policy, in text, before they recommend or buy. Most stores were written for human eyes only. When StoreClinic read 1,073 live stores the way an agent reads them, 872 (81.3%) had at least one gap an agent could not read past. The gaps are ordinary, and so are the fixes. This guide walks them in the order agents hit them.</p>
   <h2>Step 1: State your price as text</h2>
   <p>In the check, 30.0% of stores did not state a price an agent could read as text. Prices that live only inside product photos, or that appear only after a script runs, might as well not exist. Put the price in the page text next to the product name, and keep it identical everywhere it appears.</p>
-  <h2>Step 2: Make stock status readable, variant by variant</h2>
+    <p>The full page on this leak, with the two-minute check, is <a href="leak-price-only-in-image.html">the price-in-the-image leak</a>.</p>
+<h2>Step 2: Make stock status readable, variant by variant</h2>
   <p>31.8% of stores had a main product page that read as sold out, often because one sold-out variant was listed first or preselected. Agents read the state they find. List the in-stock variant first, label each variant's status in words, and never let a sold-out option be the default an agent lands on.</p>
   <h2>Step 3: Publish a returns page an agent can find</h2>
   <p>The single most common gap: 38.3% of stores had no findable returns page. Agents weigh return terms before recommending a store; in our Test Kitchen comparisons, worse return terms lost sales to an otherwise identical store. Write the page in plain sentences: how many days, what condition, who pays return shipping, how refunds are issued and how long they take. Our free <a href="returns-page-builder.html">Returns Page Builder</a> writes the page and the matching structured data from six questions.</p>
@@ -361,7 +362,8 @@
   <p>24.0% of stores had no readable shipping page, and pages that say only "calculated at checkout" leave the agent unable to quote a total. In a head-to-head Test Kitchen run, the store whose total could be computed before checkout won the order. State the cost or the free-shipping threshold, handling time, transit time, and where you ship. The free <a href="shipping-page-builder.html">Shipping Page Builder</a> does the writing and the math.</p>
   <h2>Step 5: Use a buy button that is text, not a picture</h2>
   <p>30.6% of stores had no readable add-to-cart control; the button was an image with no text an agent could act on. A real button with the words "Add to cart" in it is both the human and the machine-readable choice.</p>
-  <h2>Step 6: Do not block the door by accident</h2>
+    <p>The full page on this leak, with the two-minute check, is <a href="leak-no-readable-buy-button.html">the unreadable buy button leak</a>.</p>
+<h2>Step 6: Do not block the door by accident</h2>
   <p>Only 0.3% of stores actively blocked agents, so blocking is rarely the problem. Still, check that your robots file and any bot protection are not turning away the assistants your customers send. Being misread is the common failure; being blocked is the rare one.</p>
   <h2>Step 7: Add structured data that matches your pages</h2>
   <p>Structured data helps only when it says the same thing as the visible page. Our <a href="agent-readiness-schema-pack.html">schema pack</a> publishes the three blocks we could verify a reader for: store identity with a merchant return policy, product offers with shipping details, and product variants. Copy them, fill in your own facts, and keep them in step with your policy pages.</p>
