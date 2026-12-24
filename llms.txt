@@ -4,9 +4,10 @@
 
 ## Offers
 
-- Conversion Teardown ($349): a written audit report (PDF, 8 to 12 pages) covering the biggest conversion blockers, a revenue impact analysis, the offer and pricing structure scored from 1 to 10, product page copy diagnosis, a trust and credibility gap review, and a 7-item prioritized action plan labeled by effort. Delivered in 48 to 72 hours. Full refund if the report holds fewer than 3 specific, actionable fixes.
-- Growth Audit ($799): everything in the Conversion Teardown, plus a 15 to 20 minute Loom video walkthrough of the store, delivered in 48 hours through a priority queue, plus a live agent checkout test in which an AI shopping agent walks the store to the payment step and every wall it hits is documented.
+- Conversion Teardown ($349): a written audit report (PDF, 8 to 12 pages) covering the biggest conversion blockers, a revenue impact analysis, the offer and pricing structure scored from 1 to 10, product page copy diagnosis, a trust and credibility gap review, and a 7-item prioritized action plan labeled by effort. Delivered in 48 to 72 hours. Full refund if the report holds fewer than 3 specific, actionable fixes. Free recheck within 60 days: make the fixes and we re-crawl the store and confirm which findings closed.
+- Growth Audit ($799): everything in the Conversion Teardown, plus a 15 to 20 minute Loom video walkthrough of the store, delivered in 48 hours through a priority queue, plus a live agent checkout test in which an AI shopping agent walks the store to the payment step and every wall it hits is documented. Free recheck within 60 days, same as the Teardown.
 - Free mini-teardown: 3 specific findings from a store's public pages, sent by email, free. Request it at https://storeclinic.co/free-mini-teardown.html
+- Ordering: no call, no quote, no sales conversation. The price is published; ordering is pay, then a short intake form. StoreClinic never needs access to a customer's accounts, because audits read public pages.
 
 ## Independent Store Conversion Study (1,008 stores, Oct–Nov 2026)
 
