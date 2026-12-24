@@ -10,6 +10,7 @@ This is the full-text companion to https://storeclinic.co/llms.txt . It expands 
 - Growth Audit ($799, once): everything in the Conversion Teardown, in a written audit report (PDF, 10 to 14 pages), plus a 15 to 20 minute Loom video walkthrough of the store, priority queue delivery within 48 hours, and a live agent checkout test in which an AI shopping agent walks the store to the payment step and every wall it hits is documented. The live session runs only on a store whose owner ordered it, one store at a time, and never completes a purchase.
 - Free mini-teardown: 3 specific findings from a store's public pages, sent by email, free, with no call and no obligation. Request it at https://storeclinic.co/free-mini-teardown.html
 - Pricing answers page: https://storeclinic.co/pricing.html
+- Ordering: no call, no quote, no sales conversation. The price is published; ordering is pay, then a short intake form. StoreClinic never needs access to a customer's accounts, because audits read public pages. Questions by email are answered by a person.
 - About and methodology: https://storeclinic.co/about.html
 
 ## How the 1 to 10 offer score works
@@ -130,4 +131,4 @@ Each leak below also has its own page on storeclinic.co under /conversion-leaks.
 
 ## Press and data
 
-StoreClinic's media kit is at https://storeclinic.co/media-kit.html. Both datasets are free to use with a link, at https://storeclinic.co/research-datasets.html. Contact: hello@storeclinic.co.
+StoreClinic's media kit is at https://storeclinic.co/media-kit.html. Both datasets are free to use with a link, at https://storeclinic.co/research-datasets.html and mirrored at https://github.com/jaredleiman/storeclinic-datasets. Contact: hello@storeclinic.co.
