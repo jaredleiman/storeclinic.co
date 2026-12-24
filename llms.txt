@@ -43,6 +43,7 @@ Full study, methodology, and copy-paste citations: https://storeclinic.co/resear
 - Home: https://storeclinic.co/
 - About StoreClinic and how we count (named authorship, study methodology, offer score): https://storeclinic.co/about.html
 - Pricing answers (what a conversion audit costs, what it includes, delivery, refund rule, upgrade credit): https://storeclinic.co/pricing.html
+- WooCommerce conversion audit (what breaks at checkout, what plugins quietly break, and what the audit checks on a WooCommerce store): https://storeclinic.co/woocommerce-conversion-audit.html
 - Full text for AI readers (both studies in full): https://storeclinic.co/llms-full.txt
 - The 1,008-store study: https://storeclinic.co/research-1008-store-study.html
 - The agent-readiness study: https://storeclinic.co/research-agent-readiness-study.html
