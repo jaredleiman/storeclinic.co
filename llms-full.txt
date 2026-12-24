@@ -11,6 +11,8 @@ This is the full-text companion to https://storeclinic.co/llms.txt . It expands 
 - Free mini-teardown: 3 specific findings from a store's public pages, sent by email, free, with no call and no obligation. Request it at https://storeclinic.co/free-mini-teardown.html
 - Pricing answers page: https://storeclinic.co/pricing.html
 - WooCommerce conversion audit page: https://storeclinic.co/woocommerce-conversion-audit.html
+- Shopify conversion audit page: https://storeclinic.co/shopify-conversion-audit.html
+- Shopify checkout failures (December 24, 2026): owners report a cart drawer freezing real customers out of checkout for months while owner tests passed, drawn from 15 firsthand-read Shopify Community threads. https://storeclinic.co/blog-shopify-checkout-failures.html
 - Ordering: no call, no quote, no sales conversation. The price is published; ordering is pay, then a short intake form. StoreClinic never needs access to a customer's accounts, because audits read public pages. Questions by email are answered by a person.
 - About and methodology: https://storeclinic.co/about.html
 
